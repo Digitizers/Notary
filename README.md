@@ -192,6 +192,10 @@ See [CONTACT.md](CONTACT.md).
 
 ---
 
+## Built by Digitizer
+
+This project is built and maintained by [Digitizer](https://www.digitizer.studio/notary-proof-is-the-product/).
+
 ## License
 
 MIT
